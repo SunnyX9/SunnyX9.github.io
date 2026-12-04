@@ -7,12 +7,12 @@ plugins:
 author:
   name: Sanni Kuikka
   avatar: "/profile.jpg"
-  bio: "Computational Social Scientist and PhD candidate in Sociological Demography"
+  bio: "Postdoctoral Researcher at Karolinska Institutet, PhD in Sociological Demography, MSc in Computational Social Science"
   location: "Stockholm, Sweden"
   links:
     - label: "Email"
       icon: "fas fa-envelope"
-      url: "mailto:sanni.kuikka@sociology.su.se"
+      url: "mailto:sanni.kuikka@ki.se"
     - label: "Bluesky"
       icon: "fab fa-bluesky"
       url: "https://bsky.app/profile/sunnyx9.bsky.social"
